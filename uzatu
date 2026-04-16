@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ұзату Той | Дильназ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Premium Typography: Alice (Heading), Bad Script (Accent), Montserrat (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Bad+Script&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="Меломен - Еркем.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Music Button -->
+    <button id="music-btn" class="music-btn" title="Музыканы қосу/өшіру">
+        <svg id="music-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+        </svg>
+    </button>
+    
+    <!-- Overlay image (will be set in CSS or inline if we know the path) -->
+    
+    <header class="hero section-reveal">
+        <div class="hero-content blur-glass">
+            <h3 class="subtitle">QYZ UZATU</h3>
+            <h1 class="bride-name">DILNAZ</h1>
+            <p class="date">05.06.2026 жыл</p>
+            <div class="scroll-down">
+                <span>төмен қарай</span>
+                <div class="mouse"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Invitation Text -->
+        <section class="invitation section-reveal">
+            <div class="container">
+                <div class="decorative-element">✧</div>
+                <h2 class="script-heading">Құрметті қонақтар!</h2>
+                <p>
+                    Сіздерді сүйікті қызымыз <strong>Дильназдың</strong> Ұзату тойына арналған салтанатты ақ дастарханымыздың қадірлі қонағы болуға шақырамыз. 
+                </p>
+                <p>Қуанышымызбен бөлісіп, ақ тілектеріңізді арнауға келіңіздер!</p>
+                <div class="parents-names">
+                    Құрметпен, Қайрат, Назира
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown -->
+        <section class="timer-section section-reveal">
+            <div class="container">
+                <h2>Тойға дейін қалды</h2>
+                <div class="countdown" id="countdown">
+                    <div class="time-box">
+                        <span id="days" class="number">00</span>
+                        <span class="label">Күн</span>
+                    </div>
+                    <div class="time-box">
+                        <span id="hours" class="number">00</span>
+                        <span class="label">Сағат</span>
+                    </div>
+                    <div class="time-box">
+                        <span id="minutes" class="number">00</span>
+                        <span class="label">Минут</span>
+                    </div>
+                    <div class="time-box">
+                        <span id="seconds" class="number">00</span>
+                        <span class="label">Секунд</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program -->
+        <section class="program section-reveal">
+            <div class="container">
+                <h2>Той бағдарламасы</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="time">12:00</div>
+                        <div class="event">Қонақтардың жиналуы</div>
+                        <p class="event-desc">Welcome drink, фотосессия</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">12:30</div>
+                        <div class="event">Қыздың шығуы</div>
+                        <p class="event-desc">Салтанатты бағдарламаның басталуы</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">13:00</div>
+                        <div class="event">Негізгі бөлім</div>
+                        <p class="event-desc">Ақ тілектер мен би</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">16:00</div>
+                        <div class="event">Қыз ұзату</div>
+                        <p class="event-desc">Сынсу, Ақ жол</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dress Code Section -->
+        <section class="dresscode section-reveal">
+            <div class="container">
+                <h2>Дресс-код</h2>
+                <div class="national-style-text">
+                    <p>Қазақша ұлттық нақышта</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location -->
+        <section class="location section-reveal">
+            <div class="container">
+                <h2>Мекен-жайымыз</h2>
+                <p class="restaurant-name"><strong>"Dauir City"</strong> мейрамханасы</p>
+                <div class="map-container">
+                    <a href="https://2gis.kz/kyzylorda/geo/70000001106093957" target="_blank" class="btn primary-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Картадан ашу
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP Form -->
+        <section class="rsvp section-reveal">
+            <div class="container">
+                <h2>Қатысуыңызды растауыңызды сұраймыз</h2>
+                <div class="rsvp-buttons" style="display: flex; justify-content: center; margin-top: 2rem;">
+                    <a href="https://forms.gle/ZNoBtWMRbTEebaJP7" target="_blank" class="btn primary-btn rsvp-btn" style="text-decoration: none;">Аты-жөнді жазу (Тіркелу)</a>
+                </div>
+            </div>
+            
+            <div class="footer">
+                <p>&copy; 2026 Ұзату Той Дильназ</p>
+                <div class="decorative-element-small">✧</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
